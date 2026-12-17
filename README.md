@@ -26,9 +26,9 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 <h2>Installation Steps</h2>
 
-<b />
-<b />
+<br />
+<br />
 
-**In Progress....**
-
-<img width="500" height="300" alt="loading" src="https://github.com/user-attachments/assets/a05c9cbf-7e2c-4a33-8afd-7d6a9dd51de0" />
+<div align="center">
+<h3>Loading....</h3>
+</div>
