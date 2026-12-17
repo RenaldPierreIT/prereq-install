@@ -29,7 +29,6 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <h2>Installation Steps</h2>
 
 <br />
-<br />
 
 <div align="center">
 <h3>Loading....</h3>
